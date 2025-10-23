@@ -1,0 +1,493 @@
+{
+  "id": "4E7B8C2D-9A1F-4E6B-8C3D-2F9A1E6B8C3D",
+  "name": "Presonus Faderport 8",
+  "manufacturer": "Presonus",
+  "devicePattern": "Faderport",
+  "version": "1.0",
+  "channelCount": 8,
+  "features": {
+    "hasMotorizedFaders": true,
+    "hasEncoders": true,
+    "hasScribbleStrips": false,
+    "hasTransport": true,
+    "supportsColors": false
+  },
+  "mappings": [
+    {
+      "id": "F1000000-0000-0000-0000-000000000001",
+      "controlType": "fader",
+      "controlIndex": 0,
+      "midiChannel": 0,
+      "midiMessageType": "pitchBend",
+      "oscAddress": "/1/volume{channel}",
+      "parameterType": "volume",
+      "range": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F1000000-0000-0000-0000-000000000002",
+      "controlType": "fader",
+      "controlIndex": 1,
+      "midiChannel": 1,
+      "midiMessageType": "pitchBend",
+      "oscAddress": "/1/volume{channel}",
+      "parameterType": "volume",
+      "range": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F1000000-0000-0000-0000-000000000003",
+      "controlType": "fader",
+      "controlIndex": 2,
+      "midiChannel": 2,
+      "midiMessageType": "pitchBend",
+      "oscAddress": "/1/volume{channel}",
+      "parameterType": "volume",
+      "range": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F1000000-0000-0000-0000-000000000004",
+      "controlType": "fader",
+      "controlIndex": 3,
+      "midiChannel": 3,
+      "midiMessageType": "pitchBend",
+      "oscAddress": "/1/volume{channel}",
+      "parameterType": "volume",
+      "range": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F1000000-0000-0000-0000-000000000005",
+      "controlType": "fader",
+      "controlIndex": 4,
+      "midiChannel": 4,
+      "midiMessageType": "pitchBend",
+      "oscAddress": "/1/volume{channel}",
+      "parameterType": "volume",
+      "range": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F1000000-0000-0000-0000-000000000006",
+      "controlType": "fader",
+      "controlIndex": 5,
+      "midiChannel": 5,
+      "midiMessageType": "pitchBend",
+      "oscAddress": "/1/volume{channel}",
+      "parameterType": "volume",
+      "range": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F1000000-0000-0000-0000-000000000007",
+      "controlType": "fader",
+      "controlIndex": 6,
+      "midiChannel": 6,
+      "midiMessageType": "pitchBend",
+      "oscAddress": "/1/volume{channel}",
+      "parameterType": "volume",
+      "range": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F1000000-0000-0000-0000-000000000008",
+      "controlType": "fader",
+      "controlIndex": 7,
+      "midiChannel": 7,
+      "midiMessageType": "pitchBend",
+      "oscAddress": "/1/volume{channel}",
+      "parameterType": "volume",
+      "range": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F2000000-0000-0000-0000-000000000001",
+      "controlType": "button",
+      "controlIndex": 0,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 16,
+      "oscAddress": "/1/mute{channel}",
+      "parameterType": "mute"
+    },
+    {
+      "id": "F2000000-0000-0000-0000-000000000002",
+      "controlType": "button",
+      "controlIndex": 1,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 17,
+      "oscAddress": "/1/mute{channel}",
+      "parameterType": "mute"
+    },
+    {
+      "id": "F2000000-0000-0000-0000-000000000003",
+      "controlType": "button",
+      "controlIndex": 2,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 18,
+      "oscAddress": "/1/mute{channel}",
+      "parameterType": "mute"
+    },
+    {
+      "id": "F2000000-0000-0000-0000-000000000004",
+      "controlType": "button",
+      "controlIndex": 3,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 19,
+      "oscAddress": "/1/mute{channel}",
+      "parameterType": "mute"
+    },
+    {
+      "id": "F2000000-0000-0000-0000-000000000005",
+      "controlType": "button",
+      "controlIndex": 4,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 20,
+      "oscAddress": "/1/mute{channel}",
+      "parameterType": "mute"
+    },
+    {
+      "id": "F2000000-0000-0000-0000-000000000006",
+      "controlType": "button",
+      "controlIndex": 5,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 21,
+      "oscAddress": "/1/mute{channel}",
+      "parameterType": "mute"
+    },
+    {
+      "id": "F2000000-0000-0000-0000-000000000007",
+      "controlType": "button",
+      "controlIndex": 6,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 22,
+      "oscAddress": "/1/mute{channel}",
+      "parameterType": "mute"
+    },
+    {
+      "id": "F2000000-0000-0000-0000-000000000008",
+      "controlType": "button",
+      "controlIndex": 7,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 23,
+      "oscAddress": "/1/mute{channel}",
+      "parameterType": "mute"
+    },
+    {
+      "id": "F3000000-0000-0000-0000-000000000001",
+      "controlType": "button",
+      "controlIndex": 0,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 8,
+      "oscAddress": "/1/solo{channel}",
+      "parameterType": "solo"
+    },
+    {
+      "id": "F3000000-0000-0000-0000-000000000002",
+      "controlType": "button",
+      "controlIndex": 1,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 9,
+      "oscAddress": "/1/solo{channel}",
+      "parameterType": "solo"
+    },
+    {
+      "id": "F3000000-0000-0000-0000-000000000003",
+      "controlType": "button",
+      "controlIndex": 2,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 10,
+      "oscAddress": "/1/solo{channel}",
+      "parameterType": "solo"
+    },
+    {
+      "id": "F3000000-0000-0000-0000-000000000004",
+      "controlType": "button",
+      "controlIndex": 3,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 11,
+      "oscAddress": "/1/solo{channel}",
+      "parameterType": "solo"
+    },
+    {
+      "id": "F3000000-0000-0000-0000-000000000005",
+      "controlType": "button",
+      "controlIndex": 4,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 12,
+      "oscAddress": "/1/solo{channel}",
+      "parameterType": "solo"
+    },
+    {
+      "id": "F3000000-0000-0000-0000-000000000006",
+      "controlType": "button",
+      "controlIndex": 5,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 13,
+      "oscAddress": "/1/solo{channel}",
+      "parameterType": "solo"
+    },
+    {
+      "id": "F3000000-0000-0000-0000-000000000007",
+      "controlType": "button",
+      "controlIndex": 6,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 14,
+      "oscAddress": "/1/solo{channel}",
+      "parameterType": "solo"
+    },
+    {
+      "id": "F3000000-0000-0000-0000-000000000008",
+      "controlType": "button",
+      "controlIndex": 7,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 15,
+      "oscAddress": "/1/solo{channel}",
+      "parameterType": "solo"
+    },
+    {
+      "id": "F4000000-0000-0000-0000-000000000001",
+      "controlType": "button",
+      "controlIndex": 0,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 0,
+      "oscAddress": "",
+      "parameterType": "select"
+    },
+    {
+      "id": "F4000000-0000-0000-0000-000000000002",
+      "controlType": "button",
+      "controlIndex": 1,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 1,
+      "oscAddress": "",
+      "parameterType": "select"
+    },
+    {
+      "id": "F4000000-0000-0000-0000-000000000003",
+      "controlType": "button",
+      "controlIndex": 2,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 2,
+      "oscAddress": "",
+      "parameterType": "select"
+    },
+    {
+      "id": "F4000000-0000-0000-0000-000000000004",
+      "controlType": "button",
+      "controlIndex": 3,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 3,
+      "oscAddress": "",
+      "parameterType": "select"
+    },
+    {
+      "id": "F4000000-0000-0000-0000-000000000005",
+      "controlType": "button",
+      "controlIndex": 4,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 4,
+      "oscAddress": "",
+      "parameterType": "select"
+    },
+    {
+      "id": "F4000000-0000-0000-0000-000000000006",
+      "controlType": "button",
+      "controlIndex": 5,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 5,
+      "oscAddress": "",
+      "parameterType": "select"
+    },
+    {
+      "id": "F4000000-0000-0000-0000-000000000007",
+      "controlType": "button",
+      "controlIndex": 6,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 6,
+      "oscAddress": "",
+      "parameterType": "select"
+    },
+    {
+      "id": "F4000000-0000-0000-0000-000000000008",
+      "controlType": "button",
+      "controlIndex": 7,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 7,
+      "oscAddress": "",
+      "parameterType": "select"
+    },
+    {
+      "id": "F5000000-0000-0000-0000-000000000001",
+      "controlType": "rotary",
+      "controlIndex": 0,
+      "midiChannel": 0,
+      "midiMessageType": "controlChange",
+      "midiCC": 16,
+      "oscAddress": "/1/pan{channel}",
+      "parameterType": "pan",
+      "range": {
+        "min": -1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F5000000-0000-0000-0000-000000000002",
+      "controlType": "rotary",
+      "controlIndex": 1,
+      "midiChannel": 0,
+      "midiMessageType": "controlChange",
+      "midiCC": 17,
+      "oscAddress": "/1/pan{channel}",
+      "parameterType": "pan",
+      "range": {
+        "min": -1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F5000000-0000-0000-0000-000000000003",
+      "controlType": "rotary",
+      "controlIndex": 2,
+      "midiChannel": 0,
+      "midiMessageType": "controlChange",
+      "midiCC": 18,
+      "oscAddress": "/1/pan{channel}",
+      "parameterType": "pan",
+      "range": {
+        "min": -1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F5000000-0000-0000-0000-000000000004",
+      "controlType": "rotary",
+      "controlIndex": 3,
+      "midiChannel": 0,
+      "midiMessageType": "controlChange",
+      "midiCC": 19,
+      "oscAddress": "/1/pan{channel}",
+      "parameterType": "pan",
+      "range": {
+        "min": -1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F5000000-0000-0000-0000-000000000005",
+      "controlType": "rotary",
+      "controlIndex": 4,
+      "midiChannel": 0,
+      "midiMessageType": "controlChange",
+      "midiCC": 20,
+      "oscAddress": "/1/pan{channel}",
+      "parameterType": "pan",
+      "range": {
+        "min": -1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F5000000-0000-0000-0000-000000000006",
+      "controlType": "rotary",
+      "controlIndex": 5,
+      "midiChannel": 0,
+      "midiMessageType": "controlChange",
+      "midiCC": 21,
+      "oscAddress": "/1/pan{channel}",
+      "parameterType": "pan",
+      "range": {
+        "min": -1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F5000000-0000-0000-0000-000000000007",
+      "controlType": "rotary",
+      "controlIndex": 6,
+      "midiChannel": 0,
+      "midiMessageType": "controlChange",
+      "midiCC": 22,
+      "oscAddress": "/1/pan{channel}",
+      "parameterType": "pan",
+      "range": {
+        "min": -1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F5000000-0000-0000-0000-000000000008",
+      "controlType": "rotary",
+      "controlIndex": 7,
+      "midiChannel": 0,
+      "midiMessageType": "controlChange",
+      "midiCC": 23,
+      "oscAddress": "/1/pan{channel}",
+      "parameterType": "pan",
+      "range": {
+        "min": -1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "id": "F6000000-0000-0000-0000-000000000001",
+      "controlType": "transport",
+      "controlIndex": 0,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 46,
+      "oscAddress": "",
+      "parameterType": "bank"
+    },
+    {
+      "id": "F6000000-0000-0000-0000-000000000002",
+      "controlType": "transport",
+      "controlIndex": 1,
+      "midiChannel": 0,
+      "midiMessageType": "noteOn",
+      "midiNote": 47,
+      "oscAddress": "",
+      "parameterType": "bank"
+    }
+  ]
+}
